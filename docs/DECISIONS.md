@@ -48,6 +48,10 @@
 
 **Accepted:** Materialize separate fact tables at source grain, conformed state/month/county/age dimensions where compatible, a source manifest and documented metric catalog. Publish only portable aggregate/disclosed public data (no hospital discharge rows, provider IDs or AHRF-derived fields); keep HRSA context in independent opt-in database. Verify pinned Silver hashes and reconcile amounts/counts before persistence. Defer patient linkage, actual state HHS attribution, and predictive models until appropriate evidence exists.
 
+## 013 — Feature targets and frozen evaluation (2026-12-04)
+
+**Accepted:** Use exact previous fiscal years for expenditure and exact calendar-month lags for Medicaid-only enrollment, with chronological target splits. Use minimized SPARCS age/admission descriptors for retrospective estimated-cost regression with deterministic disjoint facility-ID groups; exclude redacted IDs and all cost/discharge-outcome covariates. Keep test labels independent of selection. Recognize release-vintage limitations, cross-sectional hospital holdout and small annual sample. No HHS/ACS/HRSA joins or fabricated individual targets.
+
 ## Decision template
 
 Record date, title, status, problem, considered options, selected approach, rationale, implications, verification and related commit or issue.

@@ -93,6 +93,13 @@ This chronological record documents completed work, evidence, decisions and next
 - **Verification:** Key/null, dimension, funding, HHS eligible audit, SPARCS totals and provider segment reconciliation checks passed; persisted database reopened successfully. All 30 tests passed (3 new Gold tests).
 - **Next:** Feature engineering and defensible temporal validation; no model trained or deployed.
 
+## 2026-12-04 — Lab 08: Feature engineering
+
+- **Completed:** Verified Gold and SPARCS hashes, constructed three feature datasets and froze nine Parquet splits; implemented `build_features.py`, documentation, audit and tests. See [lab](FEATURE_ENGINEERING.md) and [report](../reports/feature_build.json).
+- **Results:** 60 fiscal expenditure rows (30/20/10), 485 enrollment rows (335/60/90), 632,965 discharge-cost rows (426,568/101,762/104,635). 204 facility IDs assigned to disjoint groups. 2,641 redacted facility rows excluded from cost task; unavailable lags excluded rather than imputed.
+- **Verification:** Earlier periods only, exact lag dates, unique keys, disjoint groups, complete required fields, full Parquet equality. All 34 tests passed.
+- **Limits/next:** Retrospective final-vintage lags, NY-only cross-sectional estimated cost, no patient-level risk labels. No fitting or evaluation; train baselines and candidates in Lab 09.
+
 ## Entry template
 
 - Date and milestone:

@@ -1,0 +1,146 @@
+{
+  "sources": {
+    "gold_sha256": "71f6ec2b5ecc4779405047fb9cc21219c5d368b2c87dc30f1925d08aaafe6436",
+    "sparcs_sha256": "765de01db8399fc562aa81f1c8d59a2811639558ab345830c8e74fdc921ca8ce"
+  },
+  "datasets": {
+    "expenditure": {
+      "source_rows": 80,
+      "eligible_rows": 60,
+      "excluded_rows": 20,
+      "split_rows": {
+        "test": 10,
+        "train": 30,
+        "validation": 20
+      },
+      "features": [
+        "state",
+        "program",
+        "target_fiscal_year",
+        "lag1_usd",
+        "lag2_usd",
+        "prior_growth"
+      ],
+      "target": "target_expenditure_usd",
+      "outputs": {
+        "expenditure_train.parquet": "d0cd544e552ce0b0a4bd9f01dc105f6e30d274727f0c5073c17553c86556da70",
+        "expenditure_validation.parquet": "a47a1cccdc2cac83cb0d00e4bf0a5f0cd82d5fa9198179216980a27ebddb5b1b",
+        "expenditure_test.parquet": "ee496410a52df6f2b42eb6172dfc7f2b9973c1adea355521ed0247d5a8310fea"
+      },
+      "target_bounds": {
+        "test": [
+          "2025",
+          "2025"
+        ],
+        "train": [
+          "2020",
+          "2022"
+        ],
+        "validation": [
+          "2023",
+          "2024"
+        ]
+      }
+    },
+    "enrollment": {
+      "source_rows": 550,
+      "eligible_rows": 485,
+      "excluded_rows": 65,
+      "split_rows": {
+        "test": 90,
+        "train": 335,
+        "validation": 60
+      },
+      "features": [
+        "state",
+        "target_month_of_year",
+        "lag1_enrollment",
+        "lag2_enrollment",
+        "lag3_enrollment",
+        "lag12_enrollment",
+        "prior_3month_mean"
+      ],
+      "target": "target_enrollment",
+      "outputs": {
+        "enrollment_train.parquet": "b6c5ac0a62fbe15682ca292b8499fcd3ccbaac55b4a7ddc5c12318ca8b63526a",
+        "enrollment_validation.parquet": "bf2c671c1d399165c379cab9e7b86ce4a38536acf58a1dea2b76cc77cbea6e8f",
+        "enrollment_test.parquet": "e2f0569f1bd13a7fe0c76d975752810dfe60fd8e88464232ede4c38ed003fa41"
+      },
+      "target_bounds": {
+        "test": [
+          "2025-01-01",
+          "2026-06-01"
+        ],
+        "train": [
+          "2018-06-01",
+          "2023-12-01"
+        ],
+        "validation": [
+          "2024-01-01",
+          "2024-12-01"
+        ]
+      }
+    },
+    "discharge_cost": {
+      "source_rows": 635606,
+      "eligible_rows": 632965,
+      "excluded_rows": 2641,
+      "split_rows": {
+        "train": 426568,
+        "test": 104635,
+        "validation": 101762
+      },
+      "features": [
+        "age_group",
+        "type_of_admission"
+      ],
+      "target": "target_estimated_cost_usd",
+      "outputs": {
+        "discharge_cost_train.parquet": "89eaada9b558d105e96e131928a2f466e1eb74cb006e1548723efe83b6f79c3f",
+        "discharge_cost_validation.parquet": "e8872bc9564eb98d6c73e5adc46d0f6f1d428710eaabcc801d502a806424fb53",
+        "discharge_cost_test.parquet": "8d159256bf0050c4716979fea85956561c77f70db3ca40a50cfef4e9c7c747fd"
+      },
+      "facility_groups_by_split": {
+        "train": 141,
+        "test": 28,
+        "validation": 35
+      },
+      "age_cohorts_by_split": [
+        {
+          "split": "test",
+          "age_cohort": "adult",
+          "rows": 72473
+        },
+        {
+          "split": "test",
+          "age_cohort": "pediatric",
+          "rows": 32162
+        },
+        {
+          "split": "train",
+          "age_cohort": "adult",
+          "rows": 323440
+        },
+        {
+          "split": "train",
+          "age_cohort": "pediatric",
+          "rows": 103128
+        },
+        {
+          "split": "validation",
+          "age_cohort": "adult",
+          "rows": 77514
+        },
+        {
+          "split": "validation",
+          "age_cohort": "pediatric",
+          "rows": 24248
+        }
+      ]
+    }
+  },
+  "model_trained": false,
+  "built_at_utc": "2026-12-04T05:40:02.219979+00:00",
+  "validation": "passed",
+  "limitations": "Retrospective final-release lags, not vintage/as-of real-time availability; enrollment and spending all ages; NY hospital grouped cross-sectional holdout, not temporal or patient-level."
+}

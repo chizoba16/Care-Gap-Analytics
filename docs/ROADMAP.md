@@ -15,7 +15,8 @@ The platform covers both pediatric and adult Medicaid populations in NY, NJ, MD,
 5. NY SPARCS — completed: [lab and validation report](SPARCS_CLEANING.md); other four states' discharge access pending.
 6. Census ACS and HRSA — completed selected county context cleaning and exact join: [lab](COUNTY_CONTEXT_CLEANING.md); AHRF reuse permissions remain a condition for broader distribution.
 7. Gold database — completed: [lab and validation](GOLD_LAYER.md); six views and metric catalog, private AHRF database separated.
-8. Next: feature engineering with documented targets, temporal eligibility and leakage-safe splits; then model evaluation and beta deployment.
+8. Feature engineering — completed: [lab and frozen split report](FEATURE_ENGINEERING.md); three public-data research targets, no trained models.
+9. Next: train baselines/candidates, select using validation only, then evaluate frozen holdouts; beta deployment follows.
 
 ## Existing pediatric prototype development steps
 

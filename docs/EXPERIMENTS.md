@@ -16,3 +16,7 @@ For each future experiment, record:
 | Interpretation | Limitations, generalizability, fairness concerns and next decision |
 
 Forecasts should be compared against a simple historical or seasonal baseline. Classification models should include discrimination, precision/recall and calibration. Record failed or skipped experiments as such.
+
+## 2026-12-04 — L08 feature specification, pre-training
+
+Three research tasks specified and frozen, see [definitions and planned baselines](FEATURE_ENGINEERING.md) and [split/hash audit](../reports/feature_build.json). Expenditure (30/20/10) FY 2020–22/2023–24/2025; Medicaid enrollment (335/60/90) 2018–23/2024/2025–Jun 2026; NY estimated discharge cost (426,568/101,762/104,635), deterministic facility split. No fitting, hyperparameter selection, test scoring or performance claims. All transformations requiring learned parameters must be fit only on training. Report per-state/program or age-cohort error and uncertainty/limitations in L09.

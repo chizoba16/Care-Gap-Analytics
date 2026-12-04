@@ -1,5 +1,7 @@
 # Model card — version 0.1
 
+**2026-12-04 public-data research increment:** Lab 08 has prepared three separate regression/forecast feature schemas and frozen splits; none is trained or clinically validated. See [feature specification](FEATURE_ENGINEERING.md). This does not change the existing pediatric longitudinal prototype below. No individual ED/readmission labels are available from public aggregates.
+
 Status: pipeline implemented; public sample insufficient for training. No fitted model released.
 
 Intended use: reproducible method development on synthetic data, then approved retrospective research. Event predicted: any emergency encounter within 90 days, not preventability or inappropriate utilization. Missing wellness flag is a record-based proxy requiring clinical review. Under-one children excluded by the full-history requirement.
