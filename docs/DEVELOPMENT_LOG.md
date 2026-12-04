@@ -107,6 +107,12 @@ This chronological record documents completed work, evidence, decisions and next
 - **Verification:** Hashes, feature allowlist, train-only fitting, lock before test, finite predictions, subgroup evaluations; all 38 tests passed.
 - **Limits/next:** No complex candidate outperformed selected baseline in validation; annual sample small and final-vintage; hospital model poor for individual use. No live prediction or clinical validation. Holdout consumed; next research beta.
 
+## 2026-12-04 — Lab 10: Research beta platform
+
+- **Completed:** Built static dashboard, allowlisted snapshot export, five analytical module views, historical model evidence, grounded pattern-based assistant and local feedback download. Published owner-private [research beta](https://care-gap-analytics-research-beta.alertgrouse6.chatgpt.site); hosting returned succeeded.
+- **Verification:** Actual Gold hash and coverage checked, JavaScript syntax, 40 tests, browser checks of filters, query answers/unsupported year, model table and synthetic feedback download. See [implementation and limitations](BETA_PLATFORM.md).
+- **Limits/next:** No generative AI, individual risk or real-time forecasts, no server feedback collection, no external users evaluated. Invite authorized beta users and collect independent evaluation next.
+
 ## Entry template
 
 - Date and milestone:

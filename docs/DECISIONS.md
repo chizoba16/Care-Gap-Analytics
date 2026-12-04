@@ -56,6 +56,10 @@
 
 **Accepted:** Fix candidate specifications; fit only training, choose minimum validation MAE, persist selection lock and selected/best baseline hashes before test. All three selected baselines beat the tried ML candidates on validation. Keep separate tasks; no retuning against consumed holdout. Report subgroup errors and facility bootstrap uncertainty, and limit beta to descriptive research/backtest evidence, not individual interventions or actual cost savings.
 
+## 015 — Research beta scope and publication (2026-12-04)
+
+**Accepted:** Publish a private, static aggregate-only beta with a pinned data export. No raw source records, private AHRF or provider proxy estimates exposed. Use explicit filters, distinct grains, transparent model errors and deterministic supported question patterns instead of unvalidated generative SQL or clinical recommendations. Feedback export is manual; no server collection or independent evaluation yet. Verify audience before granting beta user access.
+
 ## Decision template
 
 Record date, title, status, problem, considered options, selected approach, rationale, implications, verification and related commit or issue.
