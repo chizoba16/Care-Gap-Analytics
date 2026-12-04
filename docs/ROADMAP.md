@@ -14,7 +14,8 @@ The platform covers both pediatric and adult Medicaid populations in NY, NJ, MD,
 4. HHS spending and provider enrollment — completed initial Silver audit and exploratory proxy rollups: [lab](HHS_PROVIDER_CLEANING.md); linkage sensitivity and code-reference validation remain before inference.
 5. NY SPARCS — completed: [lab and validation report](SPARCS_CLEANING.md); other four states' discharge access pending.
 6. Census ACS and HRSA — completed selected county context cleaning and exact join: [lab](COUNTY_CONTEXT_CLEANING.md); AHRF reuse permissions remain a condition for broader distribution.
-7. Next: integrate validated Silver tables and define Gold analytical measures.
+7. Gold database — completed: [lab and validation](GOLD_LAYER.md); six views and metric catalog, private AHRF database separated.
+8. Next: feature engineering with documented targets, temporal eligibility and leakage-safe splits; then model evaluation and beta deployment.
 
 ## Existing pediatric prototype development steps
 

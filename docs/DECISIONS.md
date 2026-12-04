@@ -44,6 +44,10 @@
 
 **Accepted:** Preserve ACS estimates and MOEs, translate controlled MOE sentinel to nullable value with explicit status, and calculate proportions with their actual universes and approximate MOEs. Match five-state county-equivalents exactly on FIPS. Select only documented government-source AHRF fields, retain distinct vintages and categorical shortage codes. Keep AHRF-derived data local until permission is resolved; exclude licensed third-party fields. Do not assign area estimates to patients or infer individual care gaps.
 
+## 012 — Gold fact constellation and access boundaries (2026-12-03)
+
+**Accepted:** Materialize separate fact tables at source grain, conformed state/month/county/age dimensions where compatible, a source manifest and documented metric catalog. Publish only portable aggregate/disclosed public data (no hospital discharge rows, provider IDs or AHRF-derived fields); keep HRSA context in independent opt-in database. Verify pinned Silver hashes and reconcile amounts/counts before persistence. Defer patient linkage, actual state HHS attribution, and predictive models until appropriate evidence exists.
+
 ## Decision template
 
 Record date, title, status, problem, considered options, selected approach, rationale, implications, verification and related commit or issue.

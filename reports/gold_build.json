@@ -1,0 +1,45 @@
+{
+  "built_at_utc": "2026-12-04T04:53:01.993600+00:00",
+  "validation": "passed",
+  "tables": {
+    "dim_age_cohort": 2,
+    "dim_county": 307,
+    "dim_month": 168,
+    "dim_state": 5,
+    "fact_county_acs": 307,
+    "fact_enrollment": 550,
+    "fact_expenditure": 80,
+    "fact_expenditure_lines": 6370,
+    "fact_hcpcs": 401433,
+    "fact_hcpcs_audit": 4384,
+    "fact_ndc": 39238,
+    "fact_ndc_audit": 3027,
+    "fact_ny_discharge_cohort": 2,
+    "fact_provider_enrollment_state": 5,
+    "fact_quality": 1142,
+    "metric_catalog": 6,
+    "source_manifest": 11
+  },
+  "source_hashes": {
+    "enrollment": "c83d1a3f295e8d9b89250b1d2f2ff69a82c2c573e1e3ed544645c9466a8a1000",
+    "quality": "b27dcb00f4ac645f64c6a8ec67421592217b73fcf80bc7d83f88eaaa1849e8be",
+    "cms64_detail": "c278da6ab2343764bc76fa75c4a790c2a8ee81f374f57e755dabda2f6e9d59ee",
+    "cms64_totals": "9dde0964e76a80fb7f3444463f705a20635a6c131a07e0b1163936620bc19b8c",
+    "hcpcs": "3077e755bcdf1ca51e3e8f0b3cee1b02daa637f6657955c5426028614e496ad9",
+    "ndc": "f1ceb781821e9a034fb391997594ef639cff01b9075f5ed9a96874796ba8504c",
+    "hcpcs_audit": "d47607d50aa28e1a0d68dc19da14cc5c212026a852f0dc10a4bb15c7e300326a",
+    "ndc_audit": "dcd52728e2d2ab95e774097f2de05b6e021c317d5793ac0aa134cade2bdeae32",
+    "provider": "cc20e8fb842e1963aa4fdbcdddd046fb5aa7b3514c62ea41ecaae28b22717b2d",
+    "sparcs": "765de01db8399fc562aa81f1c8d59a2811639558ab345830c8e74fdc921ca8ce",
+    "acs": "da8c1f96ce866c427e719ff5278e3caebc06ffb37c6bb2e7c9a789e9bbabbff6"
+  },
+  "public_db_sha256": "71f6ec2b5ecc4779405047fb9cc21219c5d368b2c87dc30f1925d08aaafe6436",
+  "private_context_built": true,
+  "checks": [
+    "input checksums",
+    "key uniqueness and dimension joins",
+    "financial and source reconciliation",
+    "NY cohort disclosure threshold",
+    "database reopen and views"
+  ]
+}

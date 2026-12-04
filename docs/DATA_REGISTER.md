@@ -1,5 +1,7 @@
 # Data source register
 
+Gold integration: [Lab 07](GOLD_LAYER.md) and [build audit](../reports/gold_build.json) record verified Silver input hashes, source grains, reconciliations, and separate private county access. The Gold database excludes record-level SPARCS, individual provider identifiers and AHRF-derived values.
+
 All entries below are planned unless explicitly marked otherwise. Confirm availability, terms, years and schema during acquisition. Existing synthetic pediatric evaluation is documented in `DATA_SOURCES.md` and `reports/`.
 
 | Source | Intended analytical unit / coverage | Status |

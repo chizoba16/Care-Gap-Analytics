@@ -22,6 +22,7 @@ The current implemented prototype is pediatric: it identifies a missing-wellness
 - [Data engineering lab 04 — HHS provider enrollment and spending](docs/HHS_PROVIDER_CLEANING.md)
 - [Data engineering lab 05 — NY SPARCS hospital discharge cleaning](docs/SPARCS_CLEANING.md)
 - [Data engineering lab 06 — ACS and AHRF county context](docs/COUNTY_CONTEXT_CLEANING.md)
+- [Data engineering lab 07 — Gold analytical database](docs/GOLD_LAYER.md)
 
 ## Five-state public data foundation
 
