@@ -1,0 +1,102 @@
+{
+  "input_rows": {
+    "acs": 307,
+    "ahrf": 307
+  },
+  "input_columns": {
+    "acs": 15,
+    "ahrf": 4352
+  },
+  "joined_rows": 307,
+  "joined_columns": 33,
+  "state_counts": {
+    "MD": 24,
+    "NJ": 21,
+    "NY": 62,
+    "PA": 67,
+    "VA": 133
+  },
+  "unmatched_keys": 0,
+  "duplicate_keys": 0,
+  "acs_controlled_population_moe": 307,
+  "acs_missing_by_field": {
+    "county_fips": 0,
+    "state": 0,
+    "acs_period": 0,
+    "population_estimate": 0,
+    "population_moe": 307,
+    "poverty_universe": 0,
+    "poverty_universe_moe": 0,
+    "people_below_poverty": 0,
+    "people_below_poverty_moe": 0,
+    "median_household_income_2024_usd": 0,
+    "median_household_income_moe": 0,
+    "households": 0,
+    "households_moe": 0,
+    "households_no_vehicle": 0,
+    "households_no_vehicle_moe": 0,
+    "population_moe_status": 0,
+    "poverty_pct": 0,
+    "poverty_pct_moe": 0,
+    "no_vehicle_pct": 0,
+    "no_vehicle_pct_moe": 0
+  },
+  "ahrf_selected_missing_by_field": {
+    "county_fips": 0,
+    "state": 0,
+    "county_name": 0,
+    "primary_care_hpsa_2025": 0,
+    "dental_hpsa_2025": 0,
+    "mental_health_hpsa_2025": 0,
+    "rural_urban_continuum_2023": 0,
+    "nhsc_sites_with_providers_2024": 0,
+    "nhsc_primary_care_sites_2024": 0,
+    "nhsc_dental_sites_2024": 0,
+    "nhsc_mental_health_sites_2024": 0,
+    "primary_care_hpsa_2025_status": 0,
+    "dental_hpsa_2025_status": 0,
+    "mental_health_hpsa_2025_status": 0,
+    "ahrf_release": 0
+  },
+  "acs_source_mapping": {
+    "B01003_E001": "population_estimate",
+    "B01003_M001": "population_moe",
+    "B17001_E001": "poverty_universe",
+    "B17001_M001": "poverty_universe_moe",
+    "B17001_E002": "people_below_poverty",
+    "B17001_M002": "people_below_poverty_moe",
+    "B19013_E001": "median_household_income_2024_usd",
+    "B19013_M001": "median_household_income_moe",
+    "B08201_E001": "households",
+    "B08201_M001": "households_moe",
+    "B08201_E002": "households_no_vehicle",
+    "B08201_M002": "households_no_vehicle_moe"
+  },
+  "ahrf_selected_mapping": {
+    "hpsa_prim_care_25": "primary_care_hpsa_2025",
+    "hpsa_dent_25": "dental_hpsa_2025",
+    "hpsa_mentl_hlth_25": "mental_health_hpsa_2025",
+    "rural_urban_contnm_23": "rural_urban_continuum_2023",
+    "nhsc_sites_24": "nhsc_sites_with_providers_2024",
+    "nhsc_prim_care_sites_24": "nhsc_primary_care_sites_2024",
+    "nhsc_dent_sites_24": "nhsc_dental_sites_2024",
+    "nhsc_mentl_hlth_sites_24": "nhsc_mental_health_sites_2024"
+  },
+  "inputs": {
+    "data/processed/acs_2020_2024_five_states.csv": "cbf8852acdf734d4b1287c46dd9e5c49cdfdd2676bd230c69f4102a3344b5ac2",
+    "data/processed/ahrf_2024_2025_five_states.csv": "7db5a65f9fbf7d145ffc229276761e1efe8ee2ed3e84cbaa34abbd1cc40eb663",
+    "data/raw/hrsa/AHRF_USER_TECH_2024-2025.zip": "aa03026107b8acf7fd5c5f2d0c96c30b44d254cbb122a31141a3aee2d726f680"
+  },
+  "outputs": {
+    "data/silver/acs_county_clean.csv": "78bf1a7d2f5c9447cf471485b817ea1112731b86745c960dbad09e89d95039b0",
+    "data/silver/acs_county_clean.parquet": "da8c1f96ce866c427e719ff5278e3caebc06ffb37c6bb2e7c9a789e9bbabbff6",
+    "data/silver/ahrf_county_selected_private.csv": "a1ccba1739480df4e1d2699f3b369edb47b7b3a43408f1d28ee74a04d014e140",
+    "data/silver/ahrf_county_selected_private.parquet": "52b2230fcd0e268a56f44b32c8b7e6aac17534cadd5d24412a4910520d04428d",
+    "data/silver/county_context_joined_private.csv": "f6a0653356a150dc9726593238caa860141562b03f5ad55ec526deed4c929aa9",
+    "data/silver/county_context_joined_private.parquet": "5edf7a4c63c20ac70d0548f7722bb26bf4424ad0f1952bdc0285ea3c59c51cf5"
+  },
+  "ahrf_redistribution": "private local analysis only; no AHRF-derived data in download or GitHub; AMA/AHA/ADA fields excluded",
+  "parquet_roundtrip": "passed",
+  "validation": "passed",
+  "built_at_utc": "2026-12-04T04:41:45.708228+00:00"
+}

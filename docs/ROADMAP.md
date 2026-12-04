@@ -13,8 +13,8 @@ The platform covers both pediatric and adult Medicaid populations in NY, NJ, MD,
 3. CMS-64 expenditure — completed: [lab and validation report](CMS64_CLEANING.md).
 4. HHS spending and provider enrollment — completed initial Silver audit and exploratory proxy rollups: [lab](HHS_PROVIDER_CLEANING.md); linkage sensitivity and code-reference validation remain before inference.
 5. NY SPARCS — completed: [lab and validation report](SPARCS_CLEANING.md); other four states' discharge access pending.
-6. Census ACS and HRSA — next: clean source-specific fields and assess analytic joins.
-7. Integrate validated Silver tables and define Gold analytical measures.
+6. Census ACS and HRSA — completed selected county context cleaning and exact join: [lab](COUNTY_CONTEXT_CLEANING.md); AHRF reuse permissions remain a condition for broader distribution.
+7. Next: integrate validated Silver tables and define Gold analytical measures.
 
 ## Existing pediatric prototype development steps
 

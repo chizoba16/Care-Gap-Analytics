@@ -79,6 +79,13 @@ This chronological record documents completed work, evidence, decisions and next
 - **Limits:** NY facility locations only; expected payer not reimbursement; no patient identifiers, exact service dates, or longitudinal readmission labels. No model trained. Other states pending.
 - **Next:** Census ACS and HRSA cleaning and county context.
 
+## 2026-12-03 — Lab 06: ACS and AHRF county context
+
+- **Completed:** Restored source archive and repository, verified three acquisition hashes, read AHRF technical guide, implemented `clean_county_context.py`, ACS and selected AHRF Silver CSV/Parquet and private joined table, report and tutorial.
+- **Results:** 307 counties in each source; exact one-to-one match, zero duplicate or unmatched keys; 307 controlled ACS population MOEs converted to null with status. Selected eight government-source AHRF context fields; retain vintages. No AHRF-derived values in distributed bundle or GitHub; excluded copyright-restricted third-party fields.
+- **Verification:** Full Parquet equality checks and all 27 unit tests passed (four new county tests); see [audit](../reports/county_context_cleaning.json) and [tutorial](COUNTY_CONTEXT_CLEANING.md).
+- **Next:** Gold integration with explicit grain and access conditions. No model trained.
+
 ## Entry template
 
 - Date and milestone:

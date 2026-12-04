@@ -40,6 +40,10 @@
 
 **Accepted:** Preserve every de-identified discharge, including repeated fields and redacted geography. Use separate exact and lower-bound LOS with right-censor flag; preserve nulls and distinct unknown birth weight. Use exact decimal dollars and exploratory review flags; cost and charge are not Medicaid payments. Age-band classification does not infer exact ages. Validate structural code formats, not clinical classifications. NY only, no patient linkage; future prediction requires leakage-safe feature timing.
 
+## 011 — County context and source rights (2026-12-03)
+
+**Accepted:** Preserve ACS estimates and MOEs, translate controlled MOE sentinel to nullable value with explicit status, and calculate proportions with their actual universes and approximate MOEs. Match five-state county-equivalents exactly on FIPS. Select only documented government-source AHRF fields, retain distinct vintages and categorical shortage codes. Keep AHRF-derived data local until permission is resolved; exclude licensed third-party fields. Do not assign area estimates to patients or infer individual care gaps.
+
 ## Decision template
 
 Record date, title, status, problem, considered options, selected approach, rationale, implications, verification and related commit or issue.
