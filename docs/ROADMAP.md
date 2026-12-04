@@ -16,7 +16,8 @@ The platform covers both pediatric and adult Medicaid populations in NY, NJ, MD,
 6. Census ACS and HRSA — completed selected county context cleaning and exact join: [lab](COUNTY_CONTEXT_CLEANING.md); AHRF reuse permissions remain a condition for broader distribution.
 7. Gold database — completed: [lab and validation](GOLD_LAYER.md); six views and metric catalog, private AHRF database separated.
 8. Feature engineering — completed: [lab and frozen split report](FEATURE_ENGINEERING.md); three public-data research targets, no trained models.
-9. Next: train baselines/candidates, select using validation only, then evaluate frozen holdouts; beta deployment follows.
+9. Model evaluation — completed initial comparison and frozen holdout: [Lab 09](MODEL_EVALUATION_LAB09.md); three baselines selected, hospital cost unsuitable for individual use.
+10. Next: build a research-only beta dashboard and grounded conversational interface, then evaluate usability and independent feedback.
 
 ## Existing pediatric prototype development steps
 

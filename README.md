@@ -24,6 +24,7 @@ The current implemented prototype is pediatric: it identifies a missing-wellness
 - [Data engineering lab 06 — ACS and AHRF county context](docs/COUNTY_CONTEXT_CLEANING.md)
 - [Data engineering lab 07 — Gold analytical database](docs/GOLD_LAYER.md)
 - [Data science lab 08 — Feature engineering and frozen splits](docs/FEATURE_ENGINEERING.md)
+- [Data science lab 09 — Model training and evaluation](docs/MODEL_EVALUATION_LAB09.md)
 
 ## Five-state public data foundation
 

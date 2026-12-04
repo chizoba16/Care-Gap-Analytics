@@ -52,6 +52,10 @@
 
 **Accepted:** Use exact previous fiscal years for expenditure and exact calendar-month lags for Medicaid-only enrollment, with chronological target splits. Use minimized SPARCS age/admission descriptors for retrospective estimated-cost regression with deterministic disjoint facility-ID groups; exclude redacted IDs and all cost/discharge-outcome covariates. Keep test labels independent of selection. Recognize release-vintage limitations, cross-sectional hospital holdout and small annual sample. No HHS/ACS/HRSA joins or fabricated individual targets.
 
+## 014 — Baseline-first model selection (2026-12-04)
+
+**Accepted:** Fix candidate specifications; fit only training, choose minimum validation MAE, persist selection lock and selected/best baseline hashes before test. All three selected baselines beat the tried ML candidates on validation. Keep separate tasks; no retuning against consumed holdout. Report subgroup errors and facility bootstrap uncertainty, and limit beta to descriptive research/backtest evidence, not individual interventions or actual cost savings.
+
 ## Decision template
 
 Record date, title, status, problem, considered options, selected approach, rationale, implications, verification and related commit or issue.

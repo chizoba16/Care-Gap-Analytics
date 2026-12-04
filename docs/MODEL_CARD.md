@@ -1,5 +1,7 @@
 # Model card — version 0.1
 
+**2026-12-04 Lab 09 public-data research models:** fitted and evaluated fixed candidates and selected three simpler baselines using validation only. Expenditure persistence (10 FY2025 observations, MAE $1.226B, WAPE 5.58%), enrollment persistence (90 monthly observations, MAE 8,985, WAPE 0.35%), NY age/admission group median (104,635 discharges across 28 held-out facilities, MAE $19,002, WAPE 73.07%). See [evaluation and intended-use limitations](MODEL_EVALUATION_LAB09.md). Forecasts are final-vintage retrospective; NY cost estimator is research-only and unsuitable for individual decisions. No new patient-risk models or clinical validation. Prior prototype status below remains unchanged.
+
 **2026-12-04 public-data research increment:** Lab 08 has prepared three separate regression/forecast feature schemas and frozen splits; none is trained or clinically validated. See [feature specification](FEATURE_ENGINEERING.md). This does not change the existing pediatric longitudinal prototype below. No individual ED/readmission labels are available from public aggregates.
 
 Status: pipeline implemented; public sample insufficient for training. No fitted model released.

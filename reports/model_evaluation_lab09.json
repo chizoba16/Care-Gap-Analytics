@@ -1,0 +1,366 @@
+{
+  "validation_lock_sha256": "2331a794ec0106cf89cddf5724d2268ce05a871368cee960478c1bf78adc26ce",
+  "selection": {
+    "seed": 42,
+    "selection_rule": "minimum validation MAE; ties prefer candidate insertion order",
+    "feature_manifest_sha256": "939d974de4757b36e3451efac77d70c3f2f2ec0d0eb5d6ef655a2b148daee058",
+    "tasks": {
+      "expenditure": {
+        "winner": "lag1",
+        "baseline": "lag1",
+        "validation": {
+          "lag1": {
+            "n": 20,
+            "mae": 1443723407.85,
+            "rmse": 2976029422.7234426,
+            "wape_pct": 7.0478254945618195,
+            "mean_error": -1389207939.45
+          },
+          "prior_growth": {
+            "n": 20,
+            "mae": 1484859373.785811,
+            "rmse": 2951388008.709942,
+            "wape_pct": 7.24863896609622,
+            "mean_error": 901213481.0183804
+          },
+          "ridge": {
+            "n": 20,
+            "mae": 3185865614.190451,
+            "rmse": 5115822086.781559,
+            "wape_pct": 15.55244223086821,
+            "mean_error": -2234056.7940090178
+          }
+        },
+        "artifacts": {
+          "lag1": {
+            "file": "expenditure_lag1.joblib",
+            "sha256": "c588827caad7da7eb6008cb0c2cd9f10c24b251c47e9e55ad531f9bf210347f2"
+          }
+        },
+        "feature_columns": [
+          "state",
+          "program",
+          "target_fiscal_year",
+          "lag1_usd",
+          "lag2_usd",
+          "prior_growth"
+        ],
+        "target": "target_expenditure_usd"
+      },
+      "enrollment": {
+        "winner": "lag1",
+        "baseline": "lag1",
+        "validation": {
+          "lag1": {
+            "n": 60,
+            "mae": 26499.533333333333,
+            "rmse": 36747.42823745176,
+            "wape_pct": 0.9654520501282947,
+            "mean_error": 25633.0
+          },
+          "lag12": {
+            "n": 60,
+            "mae": 366791.85,
+            "rmse": 444122.9219311361,
+            "wape_pct": 13.363252065552725,
+            "mean_error": 366791.85
+          },
+          "ridge": {
+            "n": 60,
+            "mae": 133246.0625905695,
+            "rmse": 152951.88040142803,
+            "wape_pct": 4.854526405480916,
+            "mean_error": 133246.0625905695
+          },
+          "random_forest": {
+            "n": 60,
+            "mae": 92443.8546342042,
+            "rmse": 132518.7553275745,
+            "wape_pct": 3.3679879511722657,
+            "mean_error": 91164.57720377392
+          },
+          "hist_gradient_boosting": {
+            "n": 60,
+            "mae": 35202.02228357339,
+            "rmse": 50027.37421320407,
+            "wape_pct": 1.2825080409845397,
+            "mean_error": 31305.963439577856
+          }
+        },
+        "artifacts": {
+          "lag1": {
+            "file": "enrollment_lag1.joblib",
+            "sha256": "519fd65dfe108b415f93fccbf664099fd829a172497a53134d96cd93297ffc96"
+          }
+        },
+        "feature_columns": [
+          "state",
+          "target_month_of_year",
+          "lag1_enrollment",
+          "lag2_enrollment",
+          "lag3_enrollment",
+          "lag12_enrollment",
+          "prior_3month_mean"
+        ],
+        "target": "target_enrollment"
+      },
+      "discharge_cost": {
+        "winner": "group_median",
+        "baseline": "group_median",
+        "validation": {
+          "global_median": {
+            "n": 101762,
+            "mae": 16252.287660816415,
+            "rmse": 52200.294228486084,
+            "wape_pct": 72.17804702471923,
+            "mean_error": -10211.525164992825
+          },
+          "group_median": {
+            "n": 101762,
+            "mae": 15631.795554037853,
+            "rmse": 51712.349867359095,
+            "wape_pct": 69.42237905992513,
+            "mean_error": -9723.374244413435
+          },
+          "random_forest": {
+            "n": 101762,
+            "mae": 19590.51811379976,
+            "rmse": 50777.57284664095,
+            "wape_pct": 87.00346481471409,
+            "mean_error": 2165.5783134703083
+          },
+          "hist_gradient_boosting": {
+            "n": 101762,
+            "mae": 19624.576900158765,
+            "rmse": 50799.08118473477,
+            "wape_pct": 87.15472331657729,
+            "mean_error": 2206.8855359387367
+          }
+        },
+        "artifacts": {
+          "group_median": {
+            "file": "discharge_cost_group_median.joblib",
+            "sha256": "d2ff7e25c23edfcea2c0ee0cbe688163a801521468cf03c85e365159bf0e0e41"
+          }
+        },
+        "feature_columns": [
+          "age_group",
+          "type_of_admission"
+        ],
+        "target": "target_estimated_cost_usd"
+      }
+    },
+    "versions": {
+      "python": "3.12.16",
+      "sklearn": "1.8.0",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "duckdb": "1.4.4"
+    },
+    "locked_at_utc": "2026-12-04T05:56:12.035011+00:00"
+  },
+  "heldout": {
+    "expenditure": {
+      "selected": "lag1",
+      "baseline": "lag1",
+      "test": {
+        "lag1": {
+          "n": 10,
+          "mae": 1226330963.3,
+          "rmse": 1934457674.4291615,
+          "wape_pct": 5.5769921668661695,
+          "mean_error": -1225448499.5,
+          "subgroups": [
+            {
+              "state": "MD",
+              "program": "administration",
+              "n": 1,
+              "mae": 30046392.0,
+              "rmse": 30046392.0,
+              "wape_pct": 4.093554792966344,
+              "mean_error": -30046392.0
+            },
+            {
+              "state": "MD",
+              "program": "medical_assistance",
+              "n": 1,
+              "mae": 222452490.0,
+              "rmse": 222452490.0,
+              "wape_pct": 1.2376740885875928,
+              "mean_error": -222452490.0
+            },
+            {
+              "state": "NJ",
+              "program": "administration",
+              "n": 1,
+              "mae": 107179467.0,
+              "rmse": 107179467.0,
+              "wape_pct": 8.827863034893758,
+              "mean_error": -107179467.0
+            },
+            {
+              "state": "NJ",
+              "program": "medical_assistance",
+              "n": 1,
+              "mae": 1614555134.0,
+              "rmse": 1614555134.0,
+              "wape_pct": 6.530088471049512,
+              "mean_error": -1614555134.0
+            },
+            {
+              "state": "NY",
+              "program": "administration",
+              "n": 1,
+              "mae": 1372919378.0,
+              "rmse": 1372919378.0,
+              "wape_pct": 26.973311671676154,
+              "mean_error": -1372919378.0
+            },
+            {
+              "state": "NY",
+              "program": "medical_assistance",
+              "n": 1,
+              "mae": 3148614138.0,
+              "rmse": 3148614138.0,
+              "wape_pct": 3.225728074419334,
+              "mean_error": -3148614138.0
+            },
+            {
+              "state": "PA",
+              "program": "administration",
+              "n": 1,
+              "mae": 363034600.0,
+              "rmse": 363034600.0,
+              "wape_pct": 23.072128481676902,
+              "mean_error": -363034600.0
+            },
+            {
+              "state": "PA",
+              "program": "medical_assistance",
+              "n": 1,
+              "mae": 4730022274.0,
+              "rmse": 4730022274.0,
+              "wape_pct": 9.864110150127619,
+              "mean_error": -4730022274.0
+            },
+            {
+              "state": "VA",
+              "program": "administration",
+              "n": 1,
+              "mae": 4412319.0,
+              "rmse": 4412319.0,
+              "wape_pct": 0.7789215139021083,
+              "mean_error": 4412319.0
+            },
+            {
+              "state": "VA",
+              "program": "medical_assistance",
+              "n": 1,
+              "mae": 670073441.0,
+              "rmse": 670073441.0,
+              "wape_pct": 2.9842572237719707,
+              "mean_error": -670073441.0
+            }
+          ]
+        }
+      }
+    },
+    "enrollment": {
+      "selected": "lag1",
+      "baseline": "lag1",
+      "test": {
+        "lag1": {
+          "n": 90,
+          "mae": 8984.91111111111,
+          "rmse": 12476.016794010997,
+          "wape_pct": 0.3486014595304857,
+          "mean_error": 6826.644444444444,
+          "subgroups": [
+            {
+              "state": "MD",
+              "n": 18,
+              "mae": 5508.444444444444,
+              "rmse": 7676.005153145164,
+              "wape_pct": 0.4513725431819151,
+              "mean_error": 5363.111111111111
+            },
+            {
+              "state": "NJ",
+              "n": 18,
+              "mae": 4897.277777777777,
+              "rmse": 7385.5933373321095,
+              "wape_pct": 0.3220002347305769,
+              "mean_error": 2440.722222222222
+            },
+            {
+              "state": "NY",
+              "n": 18,
+              "mae": 16641.277777777777,
+              "rmse": 21147.35602990491,
+              "wape_pct": 0.2836338953900797,
+              "mean_error": 12193.166666666666
+            },
+            {
+              "state": "PA",
+              "n": 18,
+              "mae": 9614.277777777777,
+              "rmse": 11054.901409178947,
+              "wape_pct": 0.3487011954939916,
+              "mean_error": 5872.944444444444
+            },
+            {
+              "state": "VA",
+              "n": 18,
+              "mae": 8263.277777777777,
+              "rmse": 9765.521949411841,
+              "wape_pct": 0.5431091098712661,
+              "mean_error": 8263.277777777777
+            }
+          ]
+        }
+      }
+    },
+    "discharge_cost": {
+      "selected": "group_median",
+      "baseline": "group_median",
+      "test": {
+        "group_median": {
+          "n": 104635,
+          "mae": 19002.090612510154,
+          "rmse": 74080.44887260681,
+          "wape_pct": 73.07388280029058,
+          "mean_error": -13401.632596741052,
+          "subgroups": [
+            {
+              "age_cohort": "adult",
+              "n": 72473,
+              "mae": 20141.557949719205,
+              "rmse": 74443.59209777406,
+              "wape_pct": 70.30354159258701,
+              "mean_error": -13901.491388655086
+            },
+            {
+              "age_cohort": "pediatric",
+              "n": 32162,
+              "mae": 16434.445057832225,
+              "rmse": 73255.55322252028,
+              "wape_pct": 81.99719902741548,
+              "mean_error": -12275.26401809589
+            }
+          ],
+          "uncertainty": {
+            "method": "facility-cluster bootstrap, 1000 draws",
+            "clusters": 28,
+            "mae_95pct_interval": [
+              12968.310252292285,
+              25080.963854986567
+            ]
+          }
+        }
+      }
+    }
+  },
+  "evaluated_at_utc": "2026-12-04T05:56:12.211796+00:00",
+  "status": "completed",
+  "limitations": "Retrospective final-vintage one-step forecasting; small annual sample; NY facility-ID holdout only; no clinical, causal or individual-risk validation."
+}

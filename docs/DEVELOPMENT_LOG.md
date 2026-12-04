@@ -100,6 +100,13 @@ This chronological record documents completed work, evidence, decisions and next
 - **Verification:** Earlier periods only, exact lag dates, unique keys, disjoint groups, complete required fields, full Parquet equality. All 34 tests passed.
 - **Limits/next:** Retrospective final-vintage lags, NY-only cross-sectional estimated cost, no patient-level risk labels. No fitting or evaluation; train baselines and candidates in Lab 09.
 
+## 2026-12-04 — Lab 09: Model training and evaluation
+
+- **Completed:** Trained and compared fixed baselines and Ridge/random forest/histogram boosting candidates as applicable on hashed splits; froze validation selections before test. Implemented `train_models.py`, separate environment pins, selected artifacts, evaluation report, tests and [tutorial](MODEL_EVALUATION_LAB09.md).
+- **Results:** Validation selected last-year expenditure, last-month enrollment and fitted group median cost. Held-out WAPE 5.58%, 0.35%, 73.07%; respective MAE $1.226B, 8,985 and $19,002. Cost cluster-bootstrap interval $12,968–$25,081; subgroup results in [report](../reports/model_evaluation_lab09.json).
+- **Verification:** Hashes, feature allowlist, train-only fitting, lock before test, finite predictions, subgroup evaluations; all 38 tests passed.
+- **Limits/next:** No complex candidate outperformed selected baseline in validation; annual sample small and final-vintage; hospital model poor for individual use. No live prediction or clinical validation. Holdout consumed; next research beta.
+
 ## Entry template
 
 - Date and milestone:
