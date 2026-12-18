@@ -113,6 +113,11 @@ This chronological record documents completed work, evidence, decisions and next
 - **Verification:** Actual Gold hash and coverage checked, JavaScript syntax, 40 tests, browser checks of filters, query answers/unsupported year, model table and synthetic feedback download. See [implementation and limitations](BETA_PLATFORM.md).
 - **Limits/next:** No generative AI, individual risk or real-time forecasts, no server feedback collection, no external users evaluated. Invite authorized beta users and collect independent evaluation next.
 
+## 2026-12-18 — Lab 11 evaluation preparation
+
+- Prepared a seven-task reviewer worksheet, scoring protocol and invitation draft. Verified the answer key against the L10-v1 snapshot and confirmed that the deployed Site supports external viewer invitations.
+- Reviewer selection, access grants, sessions and feedback are pending. See [evaluation protocol](BETA_EVALUATION.md).
+
 ## Entry template
 
 - Date and milestone:

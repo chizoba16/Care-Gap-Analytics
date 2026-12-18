@@ -18,7 +18,7 @@ The platform covers both pediatric and adult Medicaid populations in NY, NJ, MD,
 8. Feature engineering — completed: [lab and frozen split report](FEATURE_ENGINEERING.md); three public-data research targets, no trained models.
 9. Model evaluation — completed initial comparison and frozen holdout: [Lab 09](MODEL_EVALUATION_LAB09.md); three baselines selected, hospital cost unsuitable for individual use.
 10. Research beta — built and published owner-private: [Lab 10](BETA_PLATFORM.md); grounded pattern-based Q&A, aggregate dashboard and feedback export.
-11. Next: authorize beta reviewers, collect independent usability feedback and validate answer correctness. Generative assistant and centralized feedback remain future work.
+11. Independent beta evaluation is ready for recruitment. [Protocol, scoring key and invitation draft](BETA_EVALUATION.md). Reviewer access and completed sessions are pending.
 
 ## Existing pediatric prototype development steps
 
